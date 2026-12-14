@@ -63,10 +63,9 @@ I hold a Bachelor's degree in Economics and Management from the University of Ka
 - Field Team Management and Coaching
 - Key Performance Indicators (KPI)
 - Monitoring and Analysis
-- Market Analysis and Opportunity
-- Identification
+- Market Analysis and Opportunity Identification
 - Telecommunications and Broadband Solutions (HBB / FTTx)
-
+  
 ---
 
 ## Parcours professionnel | Professional Journey
