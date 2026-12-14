@@ -143,6 +143,8 @@ I hold a Bachelor's degree in Economics and Management from the University of Ka
 - FTTx Solutions Commercialization
 - Partner and Point-of-Sale Support
 
+---
+
 **4. Performance Management & Analysis | Gestion et analyse des performances**
 
 **FR**
