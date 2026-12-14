@@ -92,16 +92,29 @@ Complexe scolaire Proda-School
 
 ---
 
-## 🌍 Connect With Me
+## 🌍 Me retrouver | Connect With Me
+
+**FR**
+
+Retrouvons-nous sur mes différentes plateformes pour échanger, partager des connaissances et développer des opportunités de collaboration.
+
+---
+
+**EN**
+
+Connect with me across my platforms to exchange ideas, share knowledge and explore collaboration opportunities.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/boum-mpoyo-b7322b315/">
-    LinkedIn
-  </a>
-  |
-  <a href="https://github.com/boum-mpoyo">
-    GitHub
-  </a>
+  <a href="https://www.linkedin.com/in/boum-mpoyo-b7322b315/">LinkedIn</a> |
+  <a href="https://github.com/boum-mpoyo">GitHub</a> |
+  <a href="https://youtube.com/@boummpoyo">YouTube</a> |
+  <a href="https://www.facebook.com/boummpoyo">Facebook</a> |
+  <a href="https://vm.tiktok.com/ZS9aLmDYAN4Bn-ICFRK/">TikTok</a> |
+  <a href="https://www.instagram.com/boummpoyo">Instagram</a> |
+  <a href="https://x.com/boummpoyo">X</a> |
+  <a href="https://zenodo.org/records/23809221">Zenodo</a> |
+  <a href="https://orcid.org/0009-0008-0446-0860">ORCID</a> |
+  <a href="https://wa.me/243994243426">WhatsApp</a>
 </p>
 
 ---
