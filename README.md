@@ -32,6 +32,7 @@ I hold a Bachelor's degree in Economics and Management from the University of Ka
 
 ---
 
+
 ## 💼 Areas of Expertise | Domaines d'expertise
 
 - Business Development
