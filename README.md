@@ -38,6 +38,8 @@ My interests include business strategy, performance analysis, leadership, digita
 
 I hold a Bachelor's degree in Economics and Management from the University of Kamina. I am committed to continuous learning and professional development.
 
+---
+
 ## 💼 Areas of Expertise | Domaines d'expertise
 
 - Business Development
