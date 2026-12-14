@@ -422,6 +422,29 @@ I have completed training programs and earned certificates through several inter
 
 ---
 
+## 🌐 Languages | Langues
+
+**FR**
+
+- Français : 10/10
+- Swahili : 10/10
+- Lingala : 7/10
+- Anglais : 5/10
+- Espagnol : 3/10
+
+---
+
+**EN**
+
+- French: 10/10
+- Swahili: 10/10
+- Lingala: 7/10
+- English: 5/10
+- Spanish: 3/10
+
+---
+
+
 ## 🌍 Me retrouver | Connect With Me
 
 **FR**
