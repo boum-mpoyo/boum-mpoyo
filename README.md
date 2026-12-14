@@ -8,7 +8,6 @@
 <p align="center">
   Développement commercial | Télécommunications | Distribution | Leadership
 </p>
-
 ---
 
 
@@ -37,20 +36,33 @@ My experience in the telecommunications sector has enabled me to develop skills 
 My interests include business strategy, performance analysis, leadership, digital transformation and distribution network development.
 
 I hold a Bachelor's degree in Economics and Management from the University of Kamina. I am committed to continuous learning and professional development.
-
 ---
 
 ## 💼 Areas of Expertise | Domaines d'expertise
 
-- Business Development
-- Commercial Strategy
-- Sales & Distribution
-- Team Leadership
-- Performance Management
-- Market Analysis
-- Telecommunications
-- Customer Acquisition
+**FR**
 
+Développement commercial
+Stratégie et planification commerciale
+Distribution et gestion des réseaux de vente
+Acquisition et fidélisation des clients
+Management et encadrement des équipes terrain
+Suivi et analyse des indicateurs de performance (KPI)
+Analyse du marché et identification des opportunités
+Télécommunications et solutions Haut Débit (HBB / FTTx)
+
+---
+
+**EN**
+
+Business Development
+Business Strategy and Planning
+Sales and Distribution Network Management
+Customer Acquisition and Retention
+Field Team Management and Coaching
+Key Performance Indicators (KPI) Monitoring and Analysis
+Market Analysis and Opportunity Identification
+Telecommunications and Broadband Solutions (HBB / FTTx)
 ---
 
 ## 🚀 Professional Journey | Parcours professionnel
