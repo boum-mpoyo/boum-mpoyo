@@ -68,6 +68,211 @@ I hold a Bachelor's degree in Economics and Management from the University of Ka
   
 ---
 
+## Professional Skills & Digital Tools | Compétences professionnelles et outils numériques
+
+
+**1. Business Development & Commercial Strategy | Développement commercial et stratégie**
+
+**FR**
+
+- Développement et planification commerciale
+- Prospection et acquisition de clients
+- Développement du portefeuille clients
+- Négociation commerciale
+- Identification des opportunités de marché
+- Développement du chiffre d'affaires
+- Stratégies de distribution et de vente
+
+---
+
+**EN**
+
+- Business Development and Planning
+- Sales Prospecting and Customer Acquisition
+- Customer Portfolio Development
+- Commercial Negotiation
+- Market Opportunity Identification
+- Revenue Growth
+- Sales and Distribution Strategies
+
+---
+**2. Leadership & Team Management | Leadership et management**
+
+**FR**
+
+- Supervision des équipes commerciales
+- Encadrement et coaching des agents terrain
+- Animation des briefings commerciaux
+- Motivation et accompagnement des équipes
+- Coordination des activités opérationnelles
+- Suivi des performances individuelles et collectives
+
+---
+
+**EN**
+
+- Sales Team Supervision
+- Field Team Management and Coaching
+- Sales Briefings and Team Coordination
+- Team Motivation and Support
+- Operational Coordination
+- Individual and Team Performance Monitoring
+
+---
+
+
+**3. Sales Distribution & Telecommunications | Distribution et télécommunications**
+
+**FR**
+
+- Gestion et développement des réseaux de distribution
+- Gestion des sites et circuits commerciaux
+- Acquisition GSM et Airtel Money
+- Développement commercial des solutions HBB
+- Commercialisation des solutions FTTx
+- Accompagnement des partenaires et points de vente
+
+---
+
+**EN**
+
+- Sales Distribution Network Management
+- Commercial Sites and Distribution Routes Management
+- GSM and Airtel Money Acquisition
+- HBB Business Development
+- FTTx Solutions Commercialization
+- Partner and Point-of-Sale Support
+
+**4. Performance Management & Analysis | Gestion et analyse des performances**
+
+**FR**
+
+- Suivi des objectifs commerciaux
+- Analyse des indicateurs clés de performance (KPI)
+- Reporting commercial
+- Analyse des résultats MTD / LMTD
+- Identification des écarts de performance
+- Élaboration de plans d'action correctifs
+- Suivi de la productivité commerciale
+
+---
+
+**EN**
+
+- Sales Target Monitoring
+- Key Performance Indicator (KPI) Analysis
+- Sales Reporting
+- MTD / LMTD Performance Analysis
+- Performance Gap Identification
+- Corrective Action Planning
+- Sales Productivity Monitoring
+
+---
+
+**5. Strategic & Analytical Skills | Compétences stratégiques et analytiques**
+
+**FR**
+
+- Planification stratégique
+- Analyse du marché
+- Étude de la concurrence
+- Identification des zones à potentiel commercial
+- Segmentation de la clientèle
+- Analyse des opportunités commerciales
+- Prise de décision basée sur les données
+
+---
+
+**EN**
+
+- Strategic Planning
+- Market Analysis
+- Competitor Analysis
+- Commercial Potential Assessment
+- Customer Segmentation
+- Business Opportunity Analysis
+- Data-Driven Decision-Making
+
+---
+
+**6. Digital Skills & Office Applications | Compétences numériques et bureautiques**
+
+**Outils utilisés**
+
+**FR**
+
+- Microsoft Excel : tableaux de suivi, formules, fonctions, tableaux croisés dynamiques et reporting.
+- Microsoft Word : rédaction, mise en forme et structuration de documents professionnels.
+- Microsoft PowerPoint : création de présentations et présentation des résultats commerciaux.
+- Google Workspace : Gmail, Google Drive, Google Docs et Google Sheets.
+- Notion : organisation des informations et gestion documentaire.
+- Google Meet : réunions et visioconférences.
+- Microsoft Teams : communication et collaboration.
+
+---
+
+**EN**
+
+Tools in Use
+
+- Microsoft Excel: Tracking spreadsheets, formulas, functions, PivotTables and reporting.
+- Microsoft Word: Professional document writing, formatting and structuring.
+- Microsoft PowerPoint: Presentation creation and business performance reporting.
+- Google Workspace: Gmail, Google Drive, Google Docs and Google Sheets.
+- Notion: Information organization and document management.
+- Google Meet: Online meetings and video conferencing.
+- Microsoft Teams: Communication and collaboration.
+
+---
+
+**7. Skills in Development | Compétences en développement**
+
+**FR**
+
+- Visualisation des données avec Excel
+- Création et intégration de graphiques dans PowerPoint
+- Utilisation de Google Slides
+- Approfondissement de Zoom
+- Apprentissage de Trello et Asana
+
+---
+
+**EN**
+
+- Data Visualization with Excel
+- Chart Creation and Integration in PowerPoint
+- Google Slides
+- Further Development of Zoom Skills
+- Learning Trello and Asana
+
+---
+
+**8. Professional Values | Valeurs professionnelles**
+
+**FR**
+
+- Leadership et esprit d'équipe
+- Discipline et rigueur
+- Intégrité et responsabilité
+- Adaptabilité
+- Sens de l'organisation
+- Apprentissage continu
+- Orientation résultats
+
+---
+
+**EN**
+
+- Leadership and Teamwork
+- Discipline and Professional Rigor
+- Integrity and Responsibility
+- Adaptability
+- Organizational Skills
+- Continuous Learning
+- Results Orientation
+
+---
+
 ## Parcours professionnel | Professional Journey
 
 **Airtel RDC**
