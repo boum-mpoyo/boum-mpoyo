@@ -391,6 +391,37 @@ I have completed training programs and earned certificates through several inter
 
 ---
 
+## 📚 Publications & Research | Publications et travaux
+
+**FR**
+
+*1. La dépréciation du franc congolais face au dollar américain et son impact sur la vie socio-économique de la population dans la ville de Kamina*
+
+- Type : Travail de fin d'études
+- Institution : Université de Kamina
+- Soutenance : 20 août 2025
+- Auteur : Bosi Umbembe Mushikabenga
+
+"Consulter la publication sur Zenodo" (https://zenodo.org/records/23809221)
+
+**EN**
+
+*1. The Depreciation of the Congolese Franc Against the US Dollar and Its Impact on the Socio-Economic Life of the Population in the City of Kamina*
+
+- Type: Academic thesis
+- Institution: University of Kamina
+- Defense date: August 20, 2025
+- Author: Bosi Umbembe Mushikabenga
+
+"View publication on Zenodo" (https://zenodo.org/records/23809221)
+
+**🔬 Academic Profile | Profil scientifique**
+
+- ORCID: "0009-0008-0446-0860" (https://orcid.org/0009-0008-0446-0860)
+- Zenodo: "View research publications" (https://zenodo.org/records/23809221)
+
+---
+
 ## 🌍 Me retrouver | Connect With Me
 
 **FR**
