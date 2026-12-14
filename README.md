@@ -36,33 +36,36 @@ My experience in the telecommunications sector has enabled me to develop skills 
 My interests include business strategy, performance analysis, leadership, digital transformation and distribution network development.
 
 I hold a Bachelor's degree in Economics and Management from the University of Kamina. I am committed to continuous learning and professional development.
+
 ---
 
 ## 💼 Areas of Expertise | Domaines d'expertise
 
 **FR**
 
-Développement commercial
-Stratégie et planification commerciale
-Distribution et gestion des réseaux de vente
-Acquisition et fidélisation des clients
-Management et encadrement des équipes terrain
-Suivi et analyse des indicateurs de performance (KPI)
-Analyse du marché et identification des opportunités
-Télécommunications et solutions Haut Débit (HBB / FTTx)
+- Développement commercial
+- Stratégie et planification commerciale
+- Distribution et gestion des réseaux de vente
+- Acquisition et fidélisation des clients
+- Management et encadrement des équipes terrain
+- Suivi et analyse des indicateurs de performance (KPI)
+- Analyse du marché et identification des opportunités
+- Télécommunications et solutions Haut Débit (HBB / FTTx)
 
 ---
 
 **EN**
 
-Business Development
-Business Strategy and Planning
-Sales and Distribution Network Management
-Customer Acquisition and Retention
-Field Team Management and Coaching
-Key Performance Indicators (KPI) Monitoring and Analysis
-Market Analysis and Opportunity Identification
-Telecommunications and Broadband Solutions (HBB / FTTx)
+- Business Development
+- Business Strategy and Planning
+- Sales and Distribution Network Management
+- Customer Acquisition and Retention
+- Field Team Management and Coaching
+- Key Performance Indicators (KPI)
+- Monitoring and Analysis
+- Market Analysis and Opportunity
+- Identification
+- Telecommunications and Broadband - Solutions (HBB / FTTx)
 
 ---
 
@@ -137,9 +140,11 @@ My telecommunications career has involved several commercial and operational res
 **FR**
 
 **Bachelier en Sciences économiques et de gestion**
+
 Université de Kamina
 
 **Diplôme d'État en Technique commerciale et gestion**
+
 Complexe scolaire Proda-School
 
 ---
@@ -147,9 +152,11 @@ Complexe scolaire Proda-School
 **EN**
 
 **Bachelor's Degree in Economics and Management**
+
 University of Kamina
 
 **State Diploma in Commercial Techniques and Management**
+
 Complexe scolaire Proda-School
 
 ---
