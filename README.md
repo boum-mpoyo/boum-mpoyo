@@ -2,7 +2,9 @@
   <img src="./Boum-Mpoyo.png" width="100%" alt="Bannière Boum Mpoyo">
 </p>
 <h1 align="center">BOUM MPOYO</h1>
-
+<p align="center">
+  <img src="./boum-mpoyo-portrait.jpg" width="180" alt="Portrait professionnel de Boum Mpoyo">
+</p>
 <h3 align="center">Business Development & Telecommunications Professional</h3>
 
 <p align="center">
