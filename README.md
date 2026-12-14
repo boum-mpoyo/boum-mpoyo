@@ -65,8 +65,7 @@ I hold a Bachelor's degree in Economics and Management from the University of Ka
 - Monitoring and Analysis
 - Market Analysis and Opportunity
 - Identification
-- Telecommunications and Broadband
-- Solutions (HBB / FTTx)
+- Telecommunications and Broadband Solutions (HBB / FTTx)
 
 ---
 
