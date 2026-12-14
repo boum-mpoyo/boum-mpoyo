@@ -23,7 +23,7 @@ Je m'intéresse particulièrement à la stratégie commerciale, à l'analyse des
 
 Titulaire d'un baccalauréat en sciences économiques et de gestion de l'Université de Kamina, je poursuis une démarche d'apprentissage continu afin de renforcer mes compétences et d'élargir mes perspectives professionnelles.
 
-Ma conviction : « Il faut toujours essayer. Si on n'essaie pas, on ne saura jamais. »
+Ma conviction : *« Il faut toujours essayer. Si on n'essaie pas, on ne saura jamais. »*
 
 ---
 
@@ -63,32 +63,118 @@ Field Team Management and Coaching
 Key Performance Indicators (KPI) Monitoring and Analysis
 Market Analysis and Opportunity Identification
 Telecommunications and Broadband Solutions (HBB / FTTx)
+
 ---
 
-## 🚀 Professional Journey | Parcours professionnel
+## Parcours professionnel | Professional Journey
 
 **Airtel RDC**
 
-Experience in commercial operations, sales acquisition, team supervision, SIM distribution and Home Broadband / FTTx activities.
+**FR**
+
+Mon parcours dans les télécommunications s'est construit autour de plusieurs responsabilités commerciales et opérationnelles :
+
+1. Trade Ambassador (T.A)
+
+- Acquisition de nouveaux clients GSM et Airtel Money.
+- Prospection commerciale et développement du portefeuille clients.
+- Atteinte des objectifs quotidiens d'acquisition.
+
+2. Team Leader (TL)
+
+- Encadrement et accompagnement d'une équipe de 20 agents commerciaux.
+- Organisation des briefings et suivi quotidien des performances.
+- Analyse des indicateurs commerciaux et mise en œuvre d'actions correctives.
+- Coordination des activités d'acquisition GSM et HBB.
+
+3. SIM Distributor (SD)
+
+- Gestion de deux sites et circuits de distribution.
+- Développement et suivi du réseau de distribution.
+- Accompagnement des partenaires commerciaux et points de vente.
+- Contribution à la croissance du chiffre d'affaires et du réseau de distribution.
+
+4. Activités HBB / FTTx
+
+- Participation au développement commercial des solutions Internet Haut Débit.
+- Prospection, acquisition de clients et promotion des offres de connectivité.
 
 ---
 
-## 🎓 Education | Formation
+**EN**
 
-**Bachelor's Degree in Economics and Management**
+My telecommunications career has involved several commercial and operational responsibilities:
 
+1. Trade Ambassador (T.A)
+
+- GSM and Airtel Money customer acquisition.
+- Sales prospecting and customer portfolio development.
+- Achievement of daily acquisition targets.
+
+2. Team Leader (TL)
+
+- Supervision and coaching of a team of 20 sales agents.
+- Daily performance monitoring and team briefings.
+- Sales KPI analysis and implementation of corrective actions.
+- Coordination of GSM and HBB acquisition activities.
+
+3. SIM Distributor (SD)
+
+- Management of two distribution sites and routes.
+- Distribution network development and monitoring.
+- Support for commercial partners and points of sale.
+- Contribution to revenue growth and distribution network expansion.
+
+4. HBB / FTTx Activities
+
+- Participation in the commercial development of broadband solutions.
+- Customer prospecting, acquisition and promotion of connectivity services.
+
+---
+
+## 🎓 Formation académique | Education
+
+**FR**
+
+**Bachelier en Sciences économiques et de gestion**
 Université de Kamina
 
 **Diplôme d'État en Technique commerciale et gestion**
-
 Complexe scolaire Proda-School
 
 ---
 
-## 🏅 Certifications
+**EN**
 
-- HP LIFE
-- Cisco Networking Academy – Networking Basics
+**Bachelor's Degree in Economics and Management**
+University of Kamina
+
+**State Diploma in Commercial Techniques and Management**
+Complexe scolaire Proda-School
+
+---
+
+## 🏅 Certifications | Certifications
+
+**FR**
+
+J'ai suivi des formations et obtenu des certificats auprès de plusieurs plateformes internationales:
+
+- Cisco Networking Academy
+- HP LIFE Foundation
+- DisasterReady.org
+- IBM SkillsBuild
+
+---
+
+**EN**
+
+I have completed training programs and earned certificates through several international learning platforms:
+
+- Cisco Networking Academy
+- HP LIFE Foundation
+- DisasterReady.org
+- IBM SkillsBuild
 
 ---
 
