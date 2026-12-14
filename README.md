@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./Boum-Mpoyo.png" width="100%" alt="Bannière Boum Mpoyo">
+</p>
 <h1 align="center">BOUM MPOYO</h1>
 
 <h3 align="center">Business Development & Telecommunications Professional</h3>
